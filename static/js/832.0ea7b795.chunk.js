@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkakai_attendance=self.webpackChunkakai_attendance||[]).push([[832],{6832(e,a,n){n.d(a,{Share:()=>t});const t=(0,n(9344).registerPlugin)("Share",{web:()=>n.e(722).then(n.bind(n,722)).then(e=>new e.ShareWeb)})}}]);

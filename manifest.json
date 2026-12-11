@@ -1,0 +1,20 @@
+{
+  "name": "AKAI Distributors Attendance",
+  "short_name": "AKAI Attendance",
+  "description": "Staff check-in and check-out with location and Indian Standard Time.",
+  "id": "./",
+  "start_url": "./#/app",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#dfeadc",
+  "background_color": "#dfeadc",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Check in", "url": "./#/app", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
